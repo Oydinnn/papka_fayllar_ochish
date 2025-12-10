@@ -1,0 +1,25 @@
+const fs = require('fs')
+// yaratish
+fs.mkdirSync("uyIshi/src/modules", {recursive: true})
+fs.mkdirSync("uyIshi/src/router", {recursive: true})
+fs.mkdirSync("uyIshi/src/controller", {recursive: true})
+
+fs.writeFileSync("uyIshi/src/router/user.js", "")
+fs.writeFileSync("uyIshi/src/controller/user.js", "")
+fs.writeFileSync("uyIshi/src/modules/user.js", "")
+fs.writeFileSync("uyIshi/src/server.js", "")
+fs.writeFileSync("uyIshi/src/config.js", "")
+fs.writeFileSync("uyIshi/.env", "")
+
+// o'chirish
+// fs.unlinkSync("uyIshi/src/modules/user.js")
+// fs.unlinkSync("uyIshi/src/router/user.js")
+// fs.unlinkSync("uyIshi/src/controller/user.js")
+// fs.unlinkSync("uyIshi/src/server.js")
+// fs.unlinkSync("uyIshi/src/config.js")
+// fs.unlinkSync("uyIshi/.env")
+// fs.rmdirSync("uyIshi/src/modules", {recursive: true})
+// fs.rmdirSync("uyIshi/src/router", {recursive: true})
+// fs.rmdirSync("uyIshi/src/controller", {recursive: true})
+// fs.rmdirSync("uyIshi/src", {recursive: true})
+// fs.rmdirSync("uyIshi", {recursive: true})
